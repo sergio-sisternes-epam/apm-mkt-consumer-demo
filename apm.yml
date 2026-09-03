@@ -3,4 +3,4 @@ version: 0.1.0
 description: Synthetic consumer for publish demo
 dependencies:
   apm:
-  - apm-sample-package@agent-forge#v1.0.0
+    - apm-sample-package@agent-forge#v1.0.0
