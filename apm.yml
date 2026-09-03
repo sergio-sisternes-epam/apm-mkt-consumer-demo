@@ -1,7 +1,6 @@
 name: demo-consumer
 version: 0.1.0
 description: Synthetic consumer for publish demo
-
 dependencies:
   apm:
-    - apm-sample-package@agent-forge#fb2851683be0e0e7711421d518bd8dba23b0b1f6
+    - apm-sample-package@agent-forge#v1.0.0
